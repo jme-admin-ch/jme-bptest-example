@@ -46,7 +46,7 @@
 
     <properties>
         <jeap-bptestagent-api.version>10.26.0</jeap-bptestagent-api.version>
-        <jeap-bptest-orchestrator.version>18.32.0</jeap-bptest-orchestrator.version>
+        <jeap-bptest-orchestrator.version>18.34.0</jeap-bptest-orchestrator.version>
         <jme-spring-boot-integration-test.version>8.14.0</jme-spring-boot-integration-test.version>
         <maven.javadoc.skip>false</maven.javadoc.skip>
     </properties>
