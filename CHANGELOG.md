@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [19.2.0] - 2026-12-10
+
+### Dependencies
+- **ch.admin.bit.jeap:jeap-spring-boot-parent**: 42.5.0 → 42.6.0 (minor)
+- **ch.admin.bit.jeap:jeap-bptestagent-api**: 11.2.0 → 11.3.0 (minor)
+- **ch.admin.bit.jeap:jeap-bptest-orchestrator**: 20.1.0 → 20.2.0 (minor)
+- **ch.admin.bit.jeap.jme:jme-spring-boot-integration-test**: 10.4.0 → 10.5.0 (minor)
+
 ## [19.1.0] - 2026-12-09
 
 ### Dependencies
